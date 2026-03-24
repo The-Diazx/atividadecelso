@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Painel de Exercícios JavaScript</h1>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h3>1. Saudação</h3>
+            <div class="input-group">
+                <input type="text" id="inputNome" placeholder="Digite seu nome">
+                <button onclick="executarMostrarNome()">Exibir</button>
+            </div>
+            <div id="res1" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h3>2. Área do Triângulo</h3>
+            <div class="input-group">
+                <input type="number" id="baseT" placeholder="Base">
+                <input type="number" id="altT" placeholder="Altura">
+                <button onclick="executarArea()">Calcular</button>
+            </div>
+            <div id="res2" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h3>3 & 4. Conversor de Idade</h3>
+            <div class="input-group">
+                <input type="number" id="idadeAnos" placeholder="Idade em anos">
+                <button onclick="executarIdade()">Converter</button>
+            </div>
+            <div id="res3" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h3>5. Média Acadêmica</h3>
+            <div class="input-group">
+                <input type="number" id="n1" placeholder="Nota 1">
+                <input type="number" id="n2" placeholder="Nota 2">
+                <input type="number" id="n3" placeholder="Nota 3">
+                <button onclick="executarMedia()">Média</button>
+            </div>
+            <div id="res5" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h3>6. Calculadora de Desconto</h3>
+            <div class="input-group">
+                <input type="number" id="preco" placeholder="Preço R$">
+                <input type="number" id="desc" placeholder="Desconto %">
+                <button onclick="executarDesconto()">Aplicar</button>
+            </div>
+            <div id="res6" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h3>7. Tabuada</h3>
+            <div class="input-group">
+                <input type="number" id="numTab" placeholder="Número">
+                <button onclick="executarTabuada()">Gerar</button>
+            </div>
+            <div id="res7" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h3>8. Conversor de Medida</h3>
+            <div class="input-group">
+                <input type="number" id="metros" placeholder="Metros">
+                <button onclick="executarMedida()">Converter</button>
+            </div>
+            <div id="res8" class="resultado"></div>
+        </section>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
